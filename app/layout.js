@@ -1,10 +1,9 @@
 import { Geist, Geist_Mono, K2D } from "next/font/google"
 import "./globals.css"
 import { Suspense } from "react"
-import { sudahDibuka } from "@/libs/schedule"
-import { Countdown } from "./components/Countdown"
 import { Toaster } from "react-hot-toast"
 import { Gate } from "./components/Gate"
+import { Loading } from "./components/Loading"
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -35,7 +34,7 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-full flex flex-col">
         <Toaster position="top-center" />
-        <Suspense fallback={"Memuat..."}>
+        <Suspense fallback={<Loading />}>
           <Gate>{children}</Gate>
         </Suspense>
       </body>
