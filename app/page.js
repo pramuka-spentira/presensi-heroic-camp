@@ -5,7 +5,10 @@ export const instant = false
 const Page = () => {
   return (
     <div className="flex flex-col font-k2d min-h-screen max-2-md justify-center items-center gap-3">
-      <img src="/heroic-camp.png" width={160} />
+      <img
+        src="https://pramukadiy.or.id/assets/uploads/2024/08/Wosm-Pos-750x750.png"
+        width={160}
+      />
       <div className="text-center mb-5">
         <h1 className="font-extrabold">HEROIC CAMP</h1>
         <h2>Gugusdepan 18.119 & 18.120</h2>

@@ -13,7 +13,6 @@ const Countdown = ({ to }) => {
 
   return (
     <div className="min-h-screen flex flex-col font-k2d items-center justify-center gap-4 p-4">
-      <img src="/heroic-camp.png" width={120} />
       <div className="flex flex-col text-center">
         <h1 className="text-xl font-bold">HEROIC CAMP</h1>
         <p>Gugusdepan 18.119 & 18.120</p>
